@@ -1,0 +1,25 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and sync metadata
+.idea/
+.vscode/
+_notes/
+**/_notes/
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build and cache artifacts
+dist/
+build/
+.cache/
+.sass-cache/
+*.log
+*.map
+
+# Environment files
+.env
+.env.*
